@@ -1,2 +1,8 @@
-.import
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Godot 3 leftovers / misc
+.import/
 logs/
+.DS_Store
